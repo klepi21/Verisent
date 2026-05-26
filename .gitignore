@@ -1,0 +1,15 @@
+# Workspaces node modules
+node_modules/
+
+# Compiled outputs
+dist/
+out/
+.next/
+
+# Sensitive credentials
+.env
+.env*.local
+
+# System files
+.DS_Store
+*.log

@@ -1,0 +1,30 @@
+{
+  "name": "@verisent/api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsc-watch --onSuccess \"node dist/server.js\"",
+    "test": "tsc && node dist/test.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "^9.0.1",
+    "@google/genai": "^2.6.0",
+    "@verisent/types": "*",
+    "dotenv": "^16.4.5",
+    "fastify": "^4.26.2",
+    "openai": "^4.47.1",
+    "pino": "^9.1.0",
+    "pino-pretty": "^11.1.0",
+    "socket.io": "^4.7.5",
+    "viem": "^2.13.3"
+  },
+  "devDependencies": {
+    "solc": "^0.8.20",
+    "tsc-watch": "^6.2.0",
+    "typescript": "^5.4.5"
+  }
+}
